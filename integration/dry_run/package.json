@@ -5,7 +5,7 @@
     "pg": "^8.16.3"
   },
   "devDependencies": {
-    "mocha": "^11.7.1",
+    "mocha": "^12.0.3",
     "sequelize-cli": "^6.6.3"
   },
   "scripts": {
